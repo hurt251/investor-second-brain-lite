@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {"id":"a01b2c3d4e5f6071","type":"text","x":360,"y":-280,"width":460,"height":130,"color":"6","text":"# Investor Second Brain\nStart at **Home**. Learn → Plan → Protect → Review, every week."},
+    {"id":"a01b2c3d4e5f6072","type":"group","x":-20,"y":-80,"width":340,"height":420,"label":"Learn","color":"5"},
+    {"id":"a01b2c3d4e5f6073","type":"file","x":20,"y":-20,"width":260,"height":60,"file":"Stocks/Learn/Stock Learning Path.md"},
+    {"id":"a01b2c3d4e5f6074","type":"file","x":20,"y":60,"width":260,"height":60,"file":"Stocks/Investing Basics.md"},
+    {"id":"a01b2c3d4e5f6075","type":"file","x":20,"y":140,"width":260,"height":60,"file":"Stocks/Market History/Market Lessons.md"},
+    {"id":"a01b2c3d4e5f6076","type":"file","x":20,"y":220,"width":260,"height":60,"file":"Crypto/Crypto.md"},
+    {"id":"a01b2c3d4e5f6077","type":"group","x":420,"y":-80,"width":340,"height":420,"label":"Plan","color":"4"},
+    {"id":"a01b2c3d4e5f6078","type":"file","x":460,"y":-20,"width":260,"height":60,"file":"About Me/Goals.md"},
+    {"id":"a01b2c3d4e5f6079","type":"file","x":460,"y":60,"width":260,"height":60,"file":"Stocks/Income Plan.md"},
+    {"id":"a01b2c3d4e5f607a","type":"file","x":460,"y":140,"width":260,"height":60,"file":"Stocks/Risk Rules.md"},
+    {"id":"a01b2c3d4e5f607b","type":"file","x":460,"y":220,"width":260,"height":60,"file":"Money/Money Basics.md"},
+    {"id":"a01b2c3d4e5f607c","type":"group","x":860,"y":-80,"width":340,"height":420,"label":"Protect","color":"1"},
+    {"id":"a01b2c3d4e5f607d","type":"file","x":900,"y":-20,"width":260,"height":60,"file":"Security/Protect Your Money and Accounts.md"},
+    {"id":"a01b2c3d4e5f607e","type":"file","x":900,"y":60,"width":260,"height":60,"file":"Security/Lockdown/Account Lockdown.md"},
+    {"id":"a01b2c3d4e5f607f","type":"file","x":900,"y":140,"width":260,"height":60,"file":"Security/Phishing Examples.md"},
+    {"id":"a01b2c3d4e5f6080","type":"file","x":900,"y":220,"width":260,"height":60,"file":"Security/If You Get Hacked.md"},
+    {"id":"a01b2c3d4e5f6081","type":"group","x":420,"y":420,"width":340,"height":340,"label":"Track and review","color":"3"},
+    {"id":"a01b2c3d4e5f6082","type":"file","x":460,"y":480,"width":260,"height":60,"file":"Stocks/Trading Journal.md"},
+    {"id":"a01b2c3d4e5f6083","type":"file","x":460,"y":560,"width":260,"height":60,"file":"Money/Net Worth Tracker.md"},
+    {"id":"a01b2c3d4e5f6084","type":"file","x":460,"y":640,"width":260,"height":60,"file":"Reviews/Weekly Review.md"},
+    {"id":"a01b2c3d4e5f6085","type":"file","x":900,"y":500,"width":260,"height":140,"file":"Dashboard.md"}
+  ],
+  "edges": [
+    {"id":"b01b2c3d4e5f6071","fromNode":"a01b2c3d4e5f6071","fromSide":"left","toNode":"a01b2c3d4e5f6073","toSide":"top","toEnd":"arrow","label":"learn"},
+    {"id":"b01b2c3d4e5f6072","fromNode":"a01b2c3d4e5f6071","fromSide":"bottom","toNode":"a01b2c3d4e5f6078","toSide":"top","toEnd":"arrow","label":"plan"},
+    {"id":"b01b2c3d4e5f6073","fromNode":"a01b2c3d4e5f6071","fromSide":"right","toNode":"a01b2c3d4e5f607d","toSide":"top","toEnd":"arrow","label":"protect"},
+    {"id":"b01b2c3d4e5f6074","fromNode":"a01b2c3d4e5f6074","fromSide":"right","toNode":"a01b2c3d4e5f6079","toSide":"left","toEnd":"arrow","label":"then set"},
+    {"id":"b01b2c3d4e5f6075","fromNode":"a01b2c3d4e5f607a","fromSide":"bottom","toNode":"a01b2c3d4e5f6082","toSide":"top","toEnd":"arrow","label":"follow your rules"},
+    {"id":"b01b2c3d4e5f6076","fromNode":"a01b2c3d4e5f6084","fromSide":"right","toNode":"a01b2c3d4e5f6085","toSide":"left","toEnd":"arrow","label":"shows up on"},
+    {"id":"b01b2c3d4e5f6077","fromNode":"a01b2c3d4e5f607d","fromSide":"bottom","toNode":"a01b2c3d4e5f607e","toSide":"top","toEnd":"arrow"}
+  ]
+}

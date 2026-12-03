@@ -1,0 +1,71 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - '!file.inFolder("Templates")'
+
+formulas:
+  days_ago: 'if(date, (today() - date(date)).days.round(), "")'
+
+properties:
+  note.date:
+    displayName: Date
+  note.status:
+    displayName: Status
+  note.hub:
+    displayName: Hub
+  formula.days_ago:
+    displayName: "Days ago"
+
+views:
+  - type: table
+    name: Decisions
+    filters:
+      and:
+        - 'file.hasTag("decision")'
+    order:
+      - file.name
+      - date
+      - hub
+      - formula.days_ago
+    sort:
+      - property: date
+        direction: DESC
+
+  - type: table
+    name: Open ideas
+    filters:
+      and:
+        - 'file.hasTag("idea")'
+        - 'status == "open"'
+    order:
+      - file.name
+      - date
+      - hub
+    sort:
+      - property: date
+        direction: DESC
+
+  - type: table
+    name: Mistakes
+    filters:
+      and:
+        - 'file.hasTag("mistake")'
+    order:
+      - file.name
+      - date
+      - status
+      - hub
+    sort:
+      - property: date
+        direction: DESC
+
+  - type: table
+    name: Recently changed
+    limit: 15
+    order:
+      - file.name
+      - file.folder
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
