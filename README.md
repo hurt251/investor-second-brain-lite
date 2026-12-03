@@ -14,7 +14,7 @@ A free Obsidian vault for beginner investors: learn investing in plain English, 
 
 ## How to use it
 1. Install [Obsidian](https://obsidian.md) (free).
-2. Download this folder (green **Code** button → **Download ZIP**, or the zip under **Releases**) and unzip it.
+2. Download it: green **Code** button → **Download ZIP**, then unzip it.
 3. In Obsidian: **Open folder as vault** → pick the folder.
 4. Open **Start Here**.
 
